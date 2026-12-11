@@ -461,19 +461,6 @@ Reverse image search and download buttons appear on supported pins, closeups, an
 
 ---
 
-## 🧪 Testing
-
-Run the regression checks and stylesheet/template validation with Node.js.
-
-```bash
-node tools/regression-tests.js
-node tools/check-template-literals.js
-```
-
-For live browser testing on Pinterest, see the [DevTools instructions](AGENTS.md#2-live-browser-testing-required-for-behavior-changes).
-
----
-
 ## 🛠️ Troubleshooting
 
 - If the install button does not open your userscript manager, install Violentmonkey or Tampermonkey first, then try again.
